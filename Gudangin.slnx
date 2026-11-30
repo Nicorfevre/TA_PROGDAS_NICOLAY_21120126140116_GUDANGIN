@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="StokFIFO/StokFIFO.vcxproj" />
+  <Project Path="Gudangin/Gudangin.vcxproj" Id="39d19256-632e-75ed-6017-54aca4df82c4" />
 </Solution>
